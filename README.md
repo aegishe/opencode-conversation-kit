@@ -7,7 +7,7 @@ opencode 的**对话规则 + 搜索增强包**。零依赖起步：opencode 自�
 | 内容 | 作用 |
 |---|---|
 | `AGENTS.md` | 对话规则：9 条表达习惯 + 被动查证（核心，装进全局 AGENTS.md 的标记块） |
-| `skills/standard-search` | 检索纪律：四类扇出、命中必开正文、追引文、"未找到"判定（工具无关） |
+| `skills/standard-search` | 检索纪律：事实核查 vs 广度覆盖先分流、四类扇出／五路广度模板、命中必开正文、追引文、口径缺席、"未找到"判定（工具无关） |
 | `skills/use-tinyfish` | TinyFish 后端手册（可选，只有配了 TinyFish 才看） |
 | `update.ps1` | 消费端自动更新：3 天节流 + git pull + 合并进全局 |
 
